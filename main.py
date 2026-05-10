@@ -48,7 +48,6 @@ def generate(msg):
         history.append(req.json()['message'])
         if len(history) > 15:
             history[:] = [history[0]] + history[-15:]
-        print(history)
     else:
         bot.send_message(msg.from_user.id, "Fuck you!")
 
